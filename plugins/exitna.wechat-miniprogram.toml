@@ -1,0 +1,6 @@
+repository = "https://github.com/exitNA/openidea-wechat-miniprogram"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/exitNA/openidea-wechat-miniprogram/releases/download/v0.1.0/wechat-miniprogram-0.1.0.oiplugin"
+sha256 = "0a0fdf673f638fde61af4a1108b907ae3c1e022839468a4a3d9f885ce990be0a"
