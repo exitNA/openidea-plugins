@@ -1,4 +1,5 @@
 repository = "https://github.com/exitNA/openidea-wechat-miniprogram"
+suggest = ["app.wxss", "miniprogram/app.wxss", "weapp/app.wxss", "src/app.wxss", "pages/index/index.wxml", "miniprogram/pages/index/index.wxml"]
 
 [[versions]]
 version = "0.1.0"
